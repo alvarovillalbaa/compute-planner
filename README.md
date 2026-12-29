@@ -52,9 +52,11 @@ A dependency on Lab is never required. Connect estimates, jobs, and execution
 through explicit values and interfaces.
 
 [Specification](docs/specs/README.md) ·
-[Initial Lab provenance](docs/sources/lab-provenance.json) ·
+[Initial Lab provenance](docs/provenance/lab-provenance.json) ·
 [Economics migration and source checks](docs/results/2026/11-10/economics-extraction.json)
 
 The earlier installed receipt belongs to 0.1.0. Source checks for this 0.2.0
 change do not establish fresh-install or wheel acceptance. Historical receipts
 and blueprints remain unchanged. MIT terms and third-party input terms apply.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
